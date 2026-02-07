@@ -1,0 +1,8 @@
+{
+  "name": "Copy of HyperCode Pro",
+  "description": "A high-performance, AI-augmented visual programming environment inspired by Pocket Code, featuring real-time execution, AI asset generation, and a professional-grade block editor.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
